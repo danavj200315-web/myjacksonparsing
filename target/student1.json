@@ -1,0 +1,69 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "danav",
+      "location": "usa",
+      "phone": "1234567890",
+      "courses": [
+        "java",
+        "selenium"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "kim",
+      "location": "india",
+      "phone": "12345673456",
+      "courses": [
+        "python",
+        "manual"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "jhon",
+      "location": "canada",
+      "phone": "1234567230",
+      "courses": [
+        "api",
+        "karate"
+      ]
+    },
+    {
+      "id": "3c1b",
+      "name": "dl",
+      "location": "chenai",
+      "phone": "12341233456",
+      "courses": [
+        "java",
+        "sql"
+      ]
+    },
+    {
+      "id": "e3f2",
+      "name": "dl",
+      "location": "chenai",
+      "phone": "12341233456",
+      "courses": [
+        "java",
+        "sql"
+      ]
+    },
+    {
+      "id": "0337",
+      "name": "dl",
+      "location": "chenai",
+      "phone": "12341233456",
+      "courses": [
+        "java",
+        "sql"
+      ]
+    },
+    {
+      "id": "79a5",
+      "name": "dlad",
+      "location": "chenai"
+    }
+  ]
+}
